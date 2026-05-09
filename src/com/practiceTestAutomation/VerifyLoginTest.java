@@ -45,5 +45,4 @@ public class VerifyLoginTest {
 			driver.quit();
 		}
 	}
-
 }
