@@ -13,17 +13,18 @@ import org.testng.annotations.Test;
 public class VerifyLoginTest {
 
 	WebDriver driver;
-	String url = "https://practicetestautomation.com/practice-test-login/";
+	String url = "https://www.naukri.com/";
 
 	@Test
 	public void f() throws InterruptedException {
-		driver.findElement(By.xpath("//input[@id='username']")).sendKeys("student");
-		driver.findElement(By.xpath("//input[@id='password']")).sendKeys("Password123");
-		driver.findElement(By.xpath("//button[@id='submit']")).click();
-		Thread.sleep(2000);
+		
+//		driver.findElement(By.cssSelector("#login_Layer")).click();
+//		driver.findElement(By.xpath("(//label[contains(text(),'Email ID / Username')]/parent::node())/input")).sendKeys("akshayjadhav7464@gmail.com");
+//		driver.findElement(By.xpath("//input[@id='password']")).sendKeys("Password123");
+//		Thread.sleep(2000);
 
 		System.out.println("Page Title: " + driver.getTitle());
-		Thread.sleep(500);
+		Thread.sleep(2000);
 	}
 
 	@BeforeMethod
