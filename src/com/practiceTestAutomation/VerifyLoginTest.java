@@ -33,6 +33,7 @@ public class VerifyLoginTest {
 				"C:\\Users\\aksha\\Projects\\drivers\\edgedriver\\msedgedriver.exe");
 		driver.manage().window().maximize();
 		driver.get(url);
+		System.out.println("Url entered successfully.");
 		driver.manage().timeouts().implicitlyWait(Duration.ofNanos(8));
 
 		JavascriptExecutor js = (JavascriptExecutor) driver;
